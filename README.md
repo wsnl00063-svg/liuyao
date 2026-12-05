@@ -163,6 +163,6 @@ node liuyao-audit.test.js
 
 ## License / 许可
 
-No `LICENSE` file has been added yet. **MIT is proposed**, pending the author’s confirmation.
+Released under the [MIT License](LICENSE). Copyright (c) 2026 Simon Liu.
 
-仓库尚未加入许可证文件。建议使用 **MIT**，待作者确认后再加入。
+以 [MIT License](LICENSE) 发布。Copyright (c) 2026 Simon Liu.
